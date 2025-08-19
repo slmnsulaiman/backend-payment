@@ -2,7 +2,7 @@
 .env
 
 # Ignore service account key
-serviceAccountKey.json
+service-account.json
 
 # Ignore node_modules (penting!)
 node_modules/
