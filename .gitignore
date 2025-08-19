@@ -1,0 +1,11 @@
+# Ignore environment variables
+.env
+
+# Ignore service account key
+serviceAccountKey.json
+
+# Ignore node_modules (penting!)
+node_modules/
+
+# Optional: log files
+*.log
